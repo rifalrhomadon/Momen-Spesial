@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pernikahan Restu & Hany</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 1. SPLASH SCREEN -->
+    <div id="splash-screen">
+        <div class="splash-glow"></div>
+        <div class="sparkle-container" id="sparkleContainer"></div>
+
+        <div class="envelope-wrapper">
+            <div class="invitation-paper">
+                <div class="paper-inner">
+                    <div class="splash-title">The Wedding of</div>
+                    <div class="splash-names">Restu & Hany</div>
+                    <div class="splash-subtitle">21 · 07 · 2026</div>
+                    <div class="splash-invite-text">Dengan segala hormat,<br>Kami mengundang Anda untuk hadir</div>
+                </div>
+            </div>
+
+            <div class="envelope" onclick="openInvitation()">
+                <div class="front-flap"></div>
+                <div class="inner-sleeve"></div>
+                <div class="back-flap"></div>
+            </div>
+            <div class="tap-text">Tap to Open</div>
+        </div>
+    </div>
+
+    <!-- 2. MAIN CONTENT -->
+    <div class="bg-floral-left"></div>
+    <div class="bg-floral-right"></div>
+
+    <div class="container" id="main-content">
+        <div class="ornament-frame shine-border">
+            
+            <!-- Hero Section -->
+            <section class="hero-section fade-scroll">
+                <div class="image-wrapper">
+                    <img src="cover1.png" alt="Restu & Hany" class="illustration-placeholder" onerror="this.style.display='none'">
+                    <div class="corner-deco tl"></div>
+                    <div class="corner-deco tr"></div>
+                    <div class="corner-deco bl"></div>
+                    <div class="corner-deco br"></div>
+                </div>
+                
+                <div class="hero-text">
+                    <div class="title-small">THE WEDDING OF</div>
+                    <h1 class="title-big">Restu & Hany</h1>
+                    <div class="date-text">21 JULI 2026</div>
+                </div>
+                <div class="divider-gold"></div>
+            </section>
+
+            <!-- Parents -->
+            <div class="parents-grid fade-scroll">
+                <div class="parent-col">
+                    <h3>Restu Fajarriyadi</h3>
+                    <p>Putra dari<br>Bapak Suparman<br>& Ibu Siti Maryam</p>
+                </div>
+                <div class="parent-col">
+                    <h3>Hany Alivianita Maharani</h3>
+                    <p>Putri dari<br>Bapak Agus Santoso<br>& Ibu Rina Wati</p>
+                </div>
+            </div>
+
+            <!-- Countdown -->
+            <div class="countdown-wrapper fade-scroll">
+                <h4 class="section-title">MENUJU HARI BAHAGIA</h4>
+                <div class="countdown-box">
+                    <div class="time-block"><span id="days">316</span><span>Hari</span></div>
+                    <div class="time-block"><span id="hours">18</span><span>Jam</span></div>
+                    <div class="time-block"><span id="minutes">42</span><span>Menit</span></div>
+                    <div class="time-block"><span id="seconds">35</span><span>Detik</span></div>
+                </div>
+            </div>
+
+            <!-- Kalender -->
+            <div class="calendar-wrapper fade-scroll">
+                <div class="calendar-header">Juli 2026</div>
+                <div class="calendar-grid">
+                    <div class="cal-day">Sen</div><div class="cal-day">Sel</div><div class="cal-day">Rab</div><div class="cal-day">Kam</div><div class="cal-day">Jum</div><div class="cal-day">Sab</div><div class="cal-day">Min</div>
+                    
+                    <div class="cal-date empty"></div><div class="cal-date empty"></div><div class="cal-date empty"></div>
+                    <div class="cal-date">1</div><div class="cal-date">2</div><div class="cal-date">3</div><div class="cal-date">4</div>
+                    <div class="cal-date">5</div><div class="cal-date">6</div><div class="cal-date">7</div><div class="cal-date">8</div><div class="cal-date">9</div><div class="cal-date">10</div><div class="cal-date">11</div>
+                    <div class="cal-date">12</div><div class="cal-date">13</div><div class="cal-date">14</div><div class="cal-date">15</div><div class="cal-date">16</div><div class="cal-date">17</div><div class="cal-date">18</div>
+                    <div class="cal-date">19</div><div class="cal-date">20</div>
+                    <div class="cal-date highlight">21</div>
+                    <div class="cal-date">22</div><div class="cal-date">23</div><div class="cal-date">24</div><div class="cal-date">25</div>
+                    <div class="cal-date">26</div><div class="cal-date">27</div><div class="cal-date">28</div><div class="cal-date">29</div><div class="cal-date">30</div><div class="cal-date">31</div>
+                </div>
+                <div class="calendar-footer">Hari Bahagia ❤️</div>
+            </div>
+
+            <!-- Events -->
+            <div class="events-grid fade-scroll">
+                <div class="event-card tilt-effect">
+                    <h4>AKAD NIKAH</h4>
+                    <p>Selasa<br>21 Juli 2026<br>08.00 WIB</p>
+                    <div class="divider-gold small"></div>
+                    <p class="event-location">Lokasi<br>Masjid Al-Ikhlas<br>Jl. Melati No. 10<br>Malang</p>
+                </div>
+                <div class="event-card tilt-effect">
+                    <h4>RESEPSI</h4>
+                    <p>Selasa<br>21 Juli 2026<br>11.00 - 14.00 WIB</p>
+                    <div class="divider-gold small"></div>
+                    <p class="event-location">Lokasi<br>Gedung Graha Sentosa<br>Jl. Mawar No. 25<br>Malang</p>
+                </div>
+            </div>
+
+            <!-- Location -->
+            <div class="location-section fade-scroll">
+                <h4>LOKASI ACARA</h4>
+                <div class="divider-gold small"></div>
+                <p>Gedung Graha Sentosa<br>Jl. Mawar No. 25,<br>Malang, Jawa Timur</p>
+                <div class="map-placeholder">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3951.456!2d112.6304!3d-7.9666!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd7f123456%3A0x789abc!2sMalang!5e0!3m2!1sid!2sid!4v1234567890" width="100%" height="150" style="border:0; border-radius:10px;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+                <a href="https://maps.google.com" target="_blank" class="btn-map"> Buka di Google Maps</a>
+            </div>
+
+            <!-- Guest Book (Style Baru, Tanpa Avatar, Rapi) -->
+            <div class="guest-section fade-scroll">
+                <h4 class="section-title">UCAPAN & DOA</h4>
+                <form id="guestForm">
+                    <div class="form-group">
+                        <input type="text" id="guestName" placeholder="Nama Anda" required>
+                        <textarea id="guestMessage" placeholder="Tulis ucapan & doa..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn-send">
+                        <span></span> Kirim Ucapan
+                    </button>
+                </form>
+
+                <div class="comment-list" id="commentList">
+                    <!-- Komentar akan diisi oleh JavaScript dari LocalStorage -->
+                </div>
+            </div>
+
+            <footer>
+                Terima Kasih
+                <div class="footer-sub">Merupakan suatu kehormatan dan kebahagiaan bagi kami</div>
+            </footer>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -3,36 +3,41 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pernikahan Restu & Hany</title>
+    <title>Wedding of Fajar & Hany</title>
     
     <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400;600&family=Amiri:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
     
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <!-- 1. SPLASH SCREEN -->
+    <!-- 1. SPLASH SCREEN / KERTAS KELUAR DARI AMPLOP -->
     <div id="splash-screen">
         <div class="splash-glow"></div>
         <div class="sparkle-container" id="sparkleContainer"></div>
 
-        <div class="envelope-wrapper">
+        <!-- Animasi Amplop & Kertas -->
+        <div class="envelope-wrapper" onclick="openInvitation()">
+            
+            <!-- Kertas Undangan yang akan keluar -->
             <div class="invitation-paper">
                 <div class="paper-inner">
                     <div class="splash-title">The Wedding of</div>
-                    <div class="splash-names">Restu & Hany</div>
+                    <div class="splash-names">Fajar & Hany</div>
                     <div class="splash-subtitle">21 · 07 · 2026</div>
                     <div class="splash-invite-text">Dengan segala hormat,<br>Kami mengundang Anda untuk hadir</div>
                 </div>
             </div>
 
-            <div class="envelope" onclick="openInvitation()">
+            <!-- Struktur Amplop 3D -->
+            <div class="envelope">
                 <div class="front-flap"></div>
                 <div class="inner-sleeve"></div>
                 <div class="back-flap"></div>
             </div>
-            <div class="tap-text">Tap to Open</div>
+            
+            <div class="tap-text">Tap to Open ✨</div>
         </div>
     </div>
 
@@ -46,7 +51,7 @@
             <!-- Hero Section -->
             <section class="hero-section fade-scroll">
                 <div class="image-wrapper">
-                    <img src="cover1.png" alt="Restu & Hany" class="illustration-placeholder" onerror="this.style.display='none'">
+                    <img src="cover1.png" alt="Fajar & Hany" class="illustration-placeholder" onerror="this.style.display='none'">
                     <div class="corner-deco tl"></div>
                     <div class="corner-deco tr"></div>
                     <div class="corner-deco bl"></div>
@@ -55,21 +60,33 @@
                 
                 <div class="hero-text">
                     <div class="title-small">THE WEDDING OF</div>
-                    <h1 class="title-big">Restu & Hany</h1>
+                    <h1 class="title-big">Fajar & Hany</h1>
                     <div class="date-text">21 JULI 2026</div>
                 </div>
                 <div class="divider-gold"></div>
             </section>
 
+            <!-- QS Ar-Rum Ayat 21 -->
+            <section class="quran-section fade-scroll">
+                <div class="quran-arabic">
+                    وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً ۚ إِنَّ فِي ذَٰلِكَ لَآيَاتٍ لِّقَوْمٍ يَتَفَكَّرُونَ
+                </div>
+                <div class="divider-gold small"></div>
+                <div class="quran-latin">
+                    "Di antara tanda-tanda (kebesaran)-Nya ialah bahwa Dia menciptakan pasangan-pasangan untukmu dari (jenis) dirimu sendiri agar kamu merasa tenteram kepadanya. Dia menjadikan di antaramu rasa cinta dan kasih sayang. Sesungguhnya pada yang demikian itu benar-benar terdapat tanda-tanda (kebesaran Allah) bagi kaum yang berpikir."
+                </div>
+                <div class="quran-source">- Ar-Rum · Ayat 21 -</div>
+            </section>
+
             <!-- Parents -->
             <div class="parents-grid fade-scroll">
                 <div class="parent-col">
-                    <h3>Restu Fajarriyadi</h3>
-                    <p>Putra dari<br>Bapak Suparman<br>& Ibu Siti Maryam</p>
+                    <h3>Restu Fajariyadi</h3>
+                    <p>Putra Kedua dari<br>Bapak Munasis<br>& Ibu Rupyana</p>
                 </div>
                 <div class="parent-col">
-                    <h3>Hany Alivianita Maharani</h3>
-                    <p>Putri dari<br>Bapak Agus Santoso<br>& Ibu Rina Wati</p>
+                    <h3>Hany Alivianita .M.</h3>
+                    <p>Putri Pertama dari<br>Bapak Djaelani<br>& Ibu Rita Yulistyowati</p>
                 </div>
             </div>
 
@@ -106,15 +123,15 @@
             <div class="events-grid fade-scroll">
                 <div class="event-card tilt-effect">
                     <h4>AKAD NIKAH</h4>
-                    <p>Selasa<br>21 Juli 2026<br>08.00 WIB</p>
+                    <p>Selasa<br>21 Juli 2026<br>07.00 WIB - Selesai</p>
                     <div class="divider-gold small"></div>
-                    <p class="event-location">Lokasi<br>Masjid Al-Ikhlas<br>Jl. Melati No. 10<br>Malang</p>
+                    <p class="event-location">Lokasi<br>Musholla Fajar Islam<br>Krajan Timur, Sebelah Pasar Pabrik, Desa Gudang, Kec. Asembagus<br>Kab. Situbondo</p>
                 </div>
                 <div class="event-card tilt-effect">
                     <h4>RESEPSI</h4>
-                    <p>Selasa<br>21 Juli 2026<br>11.00 - 14.00 WIB</p>
+                    <p>Selasa<br>21 Juli 2026<br>13.00 WIB - Selesai</p>
                     <div class="divider-gold small"></div>
-                    <p class="event-location">Lokasi<br>Gedung Graha Sentosa<br>Jl. Mawar No. 25<br>Malang</p>
+                    <p class="event-location">Lokasi<br>Kediaman Keluarga<br>Krajan Timur, Sebelah Pasar Pabrik, Desa Gudang, Kec. Asembagus<br>Kab. Situbondo</p>
                 </div>
             </div>
 
@@ -122,14 +139,30 @@
             <div class="location-section fade-scroll">
                 <h4>LOKASI ACARA</h4>
                 <div class="divider-gold small"></div>
-                <p>Gedung Graha Sentosa<br>Jl. Mawar No. 25,<br>Malang, Jawa Timur</p>
+                <p>Kediaman Keluarga<br>Krajan Timur, Sebelah Pasar Pabrik, Desa Gudang, Kec. Asembagus,<br>Kab. Situbondo, Jawa Timur</p>
                 <div class="map-placeholder">
-                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3951.456!2d112.6304!3d-7.9666!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd7f123456%3A0x789abc!2sMalang!5e0!3m2!1sid!2sid!4v1234567890" width="100%" height="150" style="border:0; border-radius:10px;" allowfullscreen="" loading="lazy"></iframe>
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3953.382136970926!2d114.22687927500455!3d-7.749230392269544!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zN8KwNDQnNTcuMiJTIDExNMKwMTMnNDYuMCJF!5e0!3m2!1sid!2sid!4v1782317622951!5m2!1sid!2sid" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
                 </div>
-                <a href="https://maps.google.com" target="_blank" class="btn-map"> Buka di Google Maps</a>
+                <a href="https://maps.app.goo.gl/rH8cp2B4qisZRvNx6" target="_blank" class="btn-map">📍 Buka di Google Maps</a>
             </div>
 
-            <!-- Guest Book (Style Baru, Tanpa Avatar, Rapi) -->
+            <!-- REKENING / HADIAH (BRI) -->
+            <div class="bank-section fade-scroll">
+                <h4 class="section-title">💌 TANDA KASIH</h4>
+                <div class="divider-gold small"></div>
+                <p class="bank-desc">Doa dan kehadiran Anda sudah menjadi hadiah terbaik. Namun, jika ingin memberikan tanda kasih, berikut nomor rekening kami.</p>
+                
+                <div class="bank-item">
+                    <div class="bank-info">
+                        <div class="bank-name">Bank BRI</div>
+                        <div class="bank-number" id="bri-number">387301021925538</div>
+                        <div class="bank-owner">A/N Hany Alivianita</div>
+                    </div>
+                    <button class="btn-copy" onclick="copyNumber('bri-number', 'BRI')">📋 Salin</button>
+                </div>
+            </div>
+
+            <!-- Guest Book -->
             <div class="guest-section fade-scroll">
                 <h4 class="section-title">UCAPAN & DOA</h4>
                 <form id="guestForm">
@@ -138,7 +171,7 @@
                         <textarea id="guestMessage" placeholder="Tulis ucapan & doa..." required></textarea>
                     </div>
                     <button type="submit" class="btn-send">
-                        <span></span> Kirim Ucapan
+                        <span>✉️</span> Kirim Ucapan
                     </button>
                 </form>
 
@@ -154,6 +187,17 @@
 
         </div>
     </div>
+
+    <!-- 3. MUSIK LATAR & TOMBOL KONTROL -->
+    <audio id="bgMusic" loop>
+        <!-- GANTI 'lagu-pernikahan.mp3' DENGAN NAMA FILE LAGU ANDA -->
+        <source src="MerryYou.mp3" type="audio/mpeg">
+        Browser Anda tidak mendukung elemen audio.
+    </audio>
+
+    <button id="musicToggle" class="music-btn" onclick="toggleMusic()" style="display: none;">
+        🔊
+    </button>
 
     <script src="script.js"></script>
 </body>
